@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Advent of Code puzzle inputs, real and example. AoC asks people not to publish them.
+day*-input*.txt
