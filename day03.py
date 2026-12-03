@@ -8,7 +8,6 @@ if len(sys.argv) < 2:
     sys.exit(1)
 
 def read_squares(file):
-	# read squares from file, separated by empty lines
 	squares = []
 	current_square = []
 	for line in file:
@@ -63,7 +62,6 @@ def count_squares_rotated(square):
 				potential_pairs = find_bottom_right(square, i, j)
 				for k, l in potential_pairs:
 					try:
-						# find if there are two #, parralel to the line connecting p1(i, j) and p2(k, l), to the bottom left, at distance p2 - p1
 						distance = k - i + (l - j)
 						p3 = (i + distance - (k - i), j - (k - i))
 						p4 = (k + distance - (k - i), l - (k - i))
